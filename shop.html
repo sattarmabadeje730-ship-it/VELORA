@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#171614" />
+    <meta
+      name="description"
+      content="Shop the VELORA collection of considered clothing and accessories."
+    />
+    <title>Shop the collection — VELORA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+  <body data-page="shop">
+    <div id="site-header"></div>
+    <main>
+      <section class="page-hero page-hero--shop">
+        <div>
+          <p class="eyebrow eyebrow--light">The VELORA wardrobe</p>
+          <h1>Considered<br /><em>essentials.</em></h1>
+          <p>Pieces to live in, love, and return to.</p>
+        </div>
+      </section>
+      <section class="section-wrap shop-layout">
+        <aside class="filter-panel">
+          <div class="filter-title">
+            <h2>Refine</h2>
+            <button class="plain-button" type="button" data-clear-filters>
+              Clear all
+            </button>
+          </div>
+          <label class="field-label" for="category-filter">Category</label>
+          <select id="category-filter" data-filter-category>
+            <option value="All">All pieces</option>
+            <option>Women</option>
+            <option>Men</option>
+            <option>Accessories</option>
+          </select>
+          <label class="field-label" for="sort-products">Sort by</label>
+          <select id="sort-products" data-sort-products>
+            <option value="featured">Featured</option>
+            <option value="newest">Newest</option>
+            <option value="price-low">Price: low to high</option>
+            <option value="price-high">Price: high to low</option>
+            <option value="popular">Most popular</option>
+          </select>
+          <label class="field-label" for="shop-search">Search</label>
+          <div class="search-field">
+            <input
+              id="shop-search"
+              type="search"
+              placeholder="Find your piece…"
+              data-product-search
+            /><span aria-hidden="true">⌕</span>
+          </div>
+        </aside>
+        <div class="shop-results">
+          <div class="results-heading">
+            <p><span data-result-count>0</span> pieces</p>
+            <button
+              class="filter-toggle plain-button"
+              type="button"
+              data-filter-toggle
+            >
+              Filters +
+            </button>
+          </div>
+          <div
+            class="product-grid product-grid--shop"
+            data-product-list="shop"
+          ></div>
+        </div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+    <script src="JS/products.js"></script>
+    <script src="JS/app.js"></script>
+  </body>
+</html>
